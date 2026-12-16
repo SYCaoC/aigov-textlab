@@ -1,5 +1,7 @@
 # AIGov TextLab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309190.svg)](https://doi.org/10.5281/zenodo.25309190)
+
 **A Python toolkit for analysing legal obligation and policy language in global AI governance documents.**
 
 > **Release 1.0.0.** This repository is the public release of the version used in the research report *Why most global AI governance texts do not bind* (Cao 2026). It is published as research code: the scoring rules, the validation record and the text-free hand codes are fixed at this version. See `CHANGELOG.md`.
@@ -304,8 +306,8 @@ This toolkit was developed with the help of Claude (Anthropic), used as a coding
 If you use this toolkit, please cite:
 
 > CAO, Shuyu (2026). *AIGov TextLab: A Python Toolkit for Analysing Legal Obligation and Policy
-> Language in Global AI Governance Documents* (Version 1.0.0) [Computer software].
-> https://github.com/SYCaoC/aigov-textlab
+> Language in Global AI Governance Documents* (Version 1.0.0) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.25309190
 
 Citation metadata is in `CITATION.cff` (GitHub shows it under "Cite this repository").
 

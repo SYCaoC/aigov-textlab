@@ -7,7 +7,8 @@ authors:
     given-names: Shuyu
     orcid: "https://orcid.org/0009-0000-2215-0585"
 version: 1.0.0
-date-released: 2026-12-10
+date-released: 2026-12-17
+doi: 10.5281/zenodo.25309190
 license: MIT
 repository-code: "https://github.com/SYCaoC/aigov-textlab"
 abstract: >-
