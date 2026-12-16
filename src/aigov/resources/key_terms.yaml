@@ -1,0 +1,59 @@
+# Key-term groups for descriptive frequency analysis (per 1,000 tokens).
+#
+# These are DESCRIPTIVE themes for mapping the corpus, not the SMCI
+# sovereignty dictionary. Same syntax as the other lexicons
+# ("*" wildcard, "re:" regex, longest match wins).
+
+en:
+  rights_and_values:
+    - "human rights"
+    - "fundamental rights"
+    - "human dignity"
+    - "privacy"
+    - "personal data"
+    - "democra*"
+    - "rule of law"
+    - "non-discrimination"
+  innovation_and_market:
+    - "innovat*"
+    - "economic growth"
+    - "private sector"
+    - "investment*"
+    - "competitive*"
+    - "industry"
+    - "start-up*"
+  sovereignty_and_security:
+    - "sovereignty"
+    - "national security"
+    - "security"
+    - "non-interference"
+    - "territorial integrity"
+    - "national law*"
+    - "national circumstances"
+  development_and_capacity:
+    - "capacity-building"
+    - "capacity building"
+    - "developing countries"
+    - "digital divide*"
+    - "sustainable development"
+    - "global south"
+    - "right to development"
+  safety_and_risk:
+    - "safety"
+    - "safe"
+    - "risk*"
+    - "harm*"
+    - "trustworthy"
+    - "frontier"
+    - "misuse"
+  institutions_and_oversight:
+    - "oversight"
+    - "monitor*"
+    - "review"
+    - "report*"
+    - "conference of the parties"
+    - "secretariat"
+    - "panel"
+    - "dialogue"
+    - "supervisory"
+    - "authorit*"

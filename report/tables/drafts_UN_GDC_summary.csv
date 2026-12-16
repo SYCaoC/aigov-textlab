@@ -1,0 +1,5 @@
+﻿mechanism_id,step,from_doc,to_doc,from_stage,to_stage,n_from,n_to,unchanged,modified,deleted,added,softened,hardened,mixed,softening_index,binding_deleted,binding_added,mean_modal_from,mean_modal_to,share_binding_from,share_binding_to,hedges_from,hedges_to
+UN_GDC,1,UN-GDC-2024-V1-ZD,UN-GDC-2024-V2-R1,zero_draft,rev1,175,168,20,117,38,31,7,10,0,-0.026,1,2,0.891,0.994,0.051,0.06,6,7
+UN_GDC,2,UN-GDC-2024-V2-R1,UN-GDC-2024-V3-R2,rev1,rev2,168,168,42,120,6,6,4,6,0,-0.017,0,1,0.994,1.018,0.06,0.065,7,3
+UN_GDC,3,UN-GDC-2024-V3-R2,UN-GDC-2024-V4-R3,rev2,rev3_silence,168,178,88,76,4,14,7,2,0,0.066,1,0,1.018,0.955,0.065,0.056,3,9
+UN_GDC,4,UN-GDC-2024-V4-R3,UN-GDC-2024-V5-FINAL,rev3_silence,final,178,168,86,78,14,4,6,3,0,0.038,0,0,0.955,0.929,0.056,0.06,9,9

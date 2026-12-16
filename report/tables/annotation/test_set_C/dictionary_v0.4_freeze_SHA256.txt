@@ -1,0 +1,9 @@
+6eb356628ed883a622087872f0fd36a9a51014531d136e930568fcc0552f497c  src/aigov/hedging.py
+21af482a36ac95bf1877272a628bbd2afb146f607eede6a6c01ee6b20542a4b6  src/aigov/rules.py
+c8476fa2026cf4f628bf796f672e1651506c64f7dfa1d7cb11375a636ae6b4f3  src/aigov/resources/hedges.yaml
+2ce7bbaddfd7392709c15c886d75fff33828abe8007f22b02ec5bdc2292a9bcf  src/aigov/lexicon.py
+c829530c814489509f4cb995c843ad7db0b2fd6b54c01150deeb0585d5c7aa62  src/aigov/segmentation.py
+2026-12-08T22:52:17Z
+
+# 2026-12-09: after the evaluation, hedging.py gained the inherit="cap" option of annotate() (decision D40).
+# The v0.4 rules themselves are unchanged; the hashes above identify the files exactly as evaluated on test set C.

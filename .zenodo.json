@@ -1,0 +1,22 @@
+{
+  "title": "AIGov TextLab: A Python Toolkit for Analysing Legal Obligation and Policy Language in Global AI Governance Documents",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "CAO, Shuyu",
+      "orcid": "0009-0000-2215-0585"
+    }
+  ],
+  "description": "<p>AIGov TextLab converts official AI governance texts into clauses and scores how strongly each clause obliges actors to act (0 none, 1 exhortation, 2 commitment, 3 binding), following a published coding manual.</p><p>The release contains the clause segmenter, the obligation dictionary (v0.2, selected under a pre-registered rule on held-out test data; weighted kappa 0.65 on test set A and 0.54 on test set C), the coding manual, and text-free hand-coded validation labels.</p><p>Licences: code under MIT; hand-coded labels and documentation under CC BY 4.0. Official texts are not redistributed; the repository records their sources, retrieval dates and checksums.</p>",
+  "license": "mit",
+  "keywords": [
+    "artificial intelligence governance",
+    "international law",
+    "text as data",
+    "legalization",
+    "deontic modality",
+    "content analysis"
+  ],
+  "language": "eng"
+}

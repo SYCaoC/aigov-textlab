@@ -1,0 +1,60 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+# research data: keep raw documents and coded sheets out of the public repo
+data/
+corpus/
+raw/
+*_out/
+demo_output/
+coded_*.csv
+coded_*.xlsx
+book/_build/
+book/_results/
+book/_figures/
+_update/
+.venv.nosync/
+_to_delete/
+
+# --- added 2026-12-07 before the first public release (see release check) ---
+# macOS folder metadata (records file names)
+.DS_Store
+# personal to-do list with local paths
+TODO.md
+# tables that quote the official texts; text-free versions are published instead
+report/tables/_old/
+report/tables/clauses.csv
+report/tables/drafts_*_lineage.csv
+report/tables/drafts_*_pairs.csv
+report/tables/validation_sample_blind.csv
+report/tables/annotation/*_blind.csv
+report/tables/annotation/test_set_A_second_coder.csv
+report/tables/coded/*.csv
+report/tables/**/*.xlsx
+# not part of the tool release (decisions of 2026-12-07)
+paper/
+book/
+notebooks/
+report/figures/
+report/report.md
+models/
+docs/decisions.md
+docs/codebook_v0.3_questions.md
+docs/corpus_design/
+docs/corpus_expansion.md
+docs/METHODOLOGY.md
+*.egg-info/
+
+# --- added 2026-12-09 (release check, Cathy's decisions) ---
+report/_old/
+.vscode/
+build_book.command
+# frozen test set C codes with the coder's comments; the text-free copy is in report/tables/coded_public/
+report/tables/annotation/test_set_C/test_set_C_codes_*.csv
+report/tables/annotation/test_set_D/test_set_D_codes_*.csv
+
+# Segmentation check judgements: the comment column quotes official texts; a text-free version will be added later
+report/tables/segmentation_check/segmentation_check_2026-12-07_judgements.csv

@@ -1,0 +1,157 @@
+# Sovereignty-model dictionary for the SMCI (Sovereignty Model Congruence Index)
+#
+# STATUS: SEED LIST (v0.1). Derived from the theoretical description of the
+# three digital sovereignty models in Bradford (2023), "Digital Empires".
+# It MUST be calibrated before use in the thesis:
+#   1. extract discriminative terms from a separate calibration corpus
+#      (weighted log-odds, Monroe, Colaresi & Quinn 2008);
+#   2. remove terms shared across all three models (e.g. "safety",
+#      "transparency", "trustworthy", "digital sovereignty");
+#   3. validate on held-out texts never used in SMCI computation.
+# Calibration texts must NOT be the same texts used to compute SMCI.
+#
+# Weights: 2 = core term of the model, 1 = associated term.
+
+meta:
+  version: "0.1-seed"
+  status: "seed list, not yet calibrated"
+  categories: [individual, corporate, state]
+
+lexicon:
+  en:
+    individual:
+      - {term: "fundamental rights", weight: 2}
+      - {term: "human rights", weight: 2}
+      - {term: "human dignity", weight: 2}
+      - {term: "privacy", weight: 2}
+      - {term: "personal data", weight: 2}
+      - {term: "data protection", weight: 2}
+      - {term: "data subject*", weight: 2}
+      - {term: "freedom of expression", weight: 2}
+      - {term: "civil liberties", weight: 2}
+      - "non-discrimination"
+      - "discriminat*"
+      - "individual*"
+      - "consent"
+      - "redress"
+      - "remed*"
+      - "democra*"
+      - "rule of law"
+      - "personal autonomy"
+      - "human oversight"
+      - "user rights"
+    corporate:
+      - {term: "innovat*", weight: 2}
+      - {term: "pro-innovation", weight: 2}
+      - {term: "light-touch", weight: 2}
+      - {term: "self-regulat*", weight: 2}
+      - {term: "industry-led", weight: 2}
+      - {term: "private sector", weight: 2}
+      - "voluntary"
+      - "market*"
+      - "industry"
+      - "competitive*"
+      - "investment*"
+      - "economic growth"
+      - "entrepreneur*"
+      - "start-up*"
+      - "startup*"
+      - "commercial*"
+      - "business*"
+      - "company"
+      - "companies"
+      - "intellectual property"
+      - "regulatory sandbox*"
+    state:
+      - {term: "national security", weight: 2}
+      - {term: "state sovereignty", weight: 2}
+      - {term: "cyber sovereignty", weight: 2}
+      - {term: "non-interference", weight: 2}
+      - {term: "internal affairs", weight: 2}
+      - {term: "social stability", weight: 2}
+      - {term: "national conditions", weight: 2}
+      - {term: "sovereign equality", weight: 2}
+      - {term: "political security", weight: 2}
+      - {term: "state-led", weight: 2}
+      - {term: "state control", weight: 2}
+      - "sovereignty"
+      - "territorial integrity"
+      - "public security"
+      - "public order"
+      - "national laws"
+      - "national interest*"
+      - "national circumstances"
+      - "national defence"
+      - "national defense"
+      - "government*"
+      - "right to development"
+      - "development rights"
+
+  zh:
+    individual:
+      - {term: "基本权利", weight: 2}
+      - {term: "人权", weight: 2}
+      - {term: "人的尊严", weight: 2}
+      - {term: "隐私", weight: 2}
+      - {term: "个人数据", weight: 2}
+      - {term: "个人信息", weight: 2}
+      - {term: "数据保护", weight: 2}
+      - "非歧视"
+      - "歧视"
+      - "知情同意"
+      - "救济"
+      - "民主"
+    corporate:
+      - {term: "创新", weight: 2}
+      - {term: "私营部门", weight: 2}
+      - {term: "行业自律", weight: 2}
+      - "市场"
+      - "产业"
+      - "企业"
+      - "自愿"
+      - "竞争力"
+      - "投资"
+      - "经济增长"
+    state:
+      - {term: "国家安全", weight: 2}
+      - {term: "网络主权", weight: 2}
+      - {term: "不干涉内政", weight: 2}
+      - {term: "社会稳定", weight: 2}
+      - {term: "主权平等", weight: 2}
+      - "主权"
+      - "内政"
+      - "公共安全"
+      - "国情"
+      - "政府"
+      - "发展权"
+      - "国家利益"
+
+# Keywords used to extract AI-relevant passages from general texts
+# (e.g. UN General Debate speeches). Passages = matching sentences plus a
+# window of neighbouring sentences.
+ai_keywords:
+  en:
+    - "artificial intelligence"
+    - "re:(?-i:AI)"
+    - "re:(?-i:LAWS)"
+    - "machine learning"
+    - "deep learning"
+    - "algorithm*"
+    - "autonomous weapon*"
+    - "autonomous system*"
+    - "lethal autonomous"
+    - "generative"
+    - "large language model*"
+    - "foundation model*"
+    - "frontier model*"
+    - "neural network*"
+    - "automated decision*"
+  zh:
+    - "人工智能"
+    - "算法"
+    - "机器学习"
+    - "深度学习"
+    - "大模型"
+    - "生成式"
+    - "自主武器"
+    - "智能"

@@ -1,0 +1,288 @@
+check_id,doc_id,clause_id,seg_status,comment,comment_edited
+1,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0001,noise,,
+2,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0002,ok,,
+3,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0003,ok,,
+4,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0004,ok,,
+5,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0005,ok,,
+6,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0006,ok,,
+7,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0007,ok,,
+8,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0008,ok,,
+9,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0009,ok,,
+10,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0010,ok,under the cap:our agenda for addressing frontier AI risk will focus on:,
+11,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0011,ok,under the cap:our agenda for addressing frontier AI risk will focus on:,
+12,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0012,ok,,
+13,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0013,ok,,
+14,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0014,noise,participation list,
+15,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0015,noise,participation list,
+16,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0016,noise,participation list,
+17,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0017,noise,participation list,
+18,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0018,noise,participation list,
+19,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0019,noise,participation list,
+20,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0020,noise,,
+21,SUMMIT-2023-BLETCHLEY,SUMMIT-2023-BLETCHLEY::0021,noise,,
+22,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0001,noise,,
+23,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0002,noise,code,
+24,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0003,ok,属于一个cap也可以和下文第一句直接结合？,
+25,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0004,ok,,
+26,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0005,ok,,
+27,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0006,ok,,
+28,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0007,ok,,
+29,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0008,ok,,
+30,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0009,ok,,
+31,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0010,ok,,
+32,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0011,ok,,
+33,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0012,ok,,
+34,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0013,ok,,
+35,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0014,ok,,
+36,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0015,ok,,
+37,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0016,ok,,
+38,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0017,ok,,
+39,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0018,ok,,
+40,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0019,ok,,
+41,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0020,ok,,
+42,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0021,ok,这个也感觉可以直接和上文放在一起，并且本身句子没有实际意思？,
+43,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0022,ok,,
+44,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0023,ok,,
+45,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0024,ok,,
+46,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0025,ok,,
+47,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0026,ok,,
+48,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0027,ok,,
+49,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0028,ok,,
+50,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0029,merge_prev,这些就属于是b之下的，得看格式才能看得出来的,
+51,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0030,merge_prev,,
+52,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0031,ok,,
+53,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0032,ok,,
+54,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0033,ok,,
+55,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0034,ok,,
+56,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0035,ok,,
+57,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0036,ok,,
+58,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0037,ok,,
+59,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0038,ok,,
+60,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0039,ok,,
+61,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0040,ok,,
+62,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0041,ok,,
+63,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0042,ok,,
+64,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0043,ok,,
+65,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0044,ok,,
+66,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0045,ok,,
+67,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0046,ok,,
+68,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0047,ok,,
+69,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0048,ok,,
+70,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0049,ok,这里就是cap,
+71,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0050,merge_prev,都应该放在cap之下，因为cap就代表着shall adopt 3分了,
+72,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0051,merge_prev,都应该放在cap之下，因为cap就代表着shall adopt 3分了,
+73,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0052,merge_prev,都应该放在cap之下，因为cap就代表着shall adopt 3分了,
+74,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0053,ok,,
+75,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0054,ok,,
+76,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0055,ok,,
+77,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0056,ok,,
+78,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0057,merge_prev,都应该放在cap之下，因为cap就代表着shall  3分了,
+79,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0058,merge_prev,都应该放在cap之下，因为cap就代表着shall  3分了,
+80,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0059,merge_prev,都应该放在cap之下，因为cap就代表着shall  3分了,
+81,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0060,merge_prev,都应该放在cap之下，因为cap就代表着shall  3分了,
+82,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0061,merge_prev,都应该放在cap之下，因为cap就代表着shall  3分了,
+83,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0062,merge_prev,都应该放在cap之下，因为cap就代表着shall  3分了,
+84,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0063,merge_prev,都应该放在cap之下，因为cap就代表着shall  3分了,
+85,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0064,ok,,
+86,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0065,ok,,
+87,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0066,ok,,
+88,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0067,ok,,
+89,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0068,ok,,
+90,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0069,ok,,
+91,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0070,ok,,
+92,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0071,ok,,
+93,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0072,noise,这是title了 之下才是其他的article,
+94,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0073,noise,这是article title,
+95,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0074,ok,,
+96,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0075,ok,cap,
+97,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0076,merge_prev,shall be with the cap shall is 3 point,
+98,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0077,merge_prev,,
+99,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0078,merge_prev,,
+100,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0079,merge_prev,,
+101,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0080,merge_prev,,
+102,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0081,merge_prev,,
+103,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0082,ok,,
+104,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0083,ok,,
+105,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0084,ok,,
+106,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0085,ok,,
+107,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0086,ok,,
+108,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0087,ok,,
+109,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0088,ok,,
+110,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0089,ok,,
+111,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0090,ok,,
+112,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0091,ok,,
+113,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0092,ok,,
+114,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0093,ok,,
+115,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0094,ok,,
+116,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0095,ok,,
+117,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0096,ok,,
+118,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0097,ok,,
+119,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0098,ok,,
+120,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0099,ok,,
+121,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0100,ok,,
+122,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0101,ok,,
+123,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0102,ok,,
+124,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0103,ok,,
+125,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0104,ok,,
+126,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0105,ok,,
+127,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0106,ok,,
+128,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0107,ok,,
+129,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0108,ok,,
+130,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0109,ok,,
+131,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0110,ok,,
+132,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0111,ok,,
+133,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0112,ok,,
+134,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0113,ok,,
+135,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0114,ok,,
+136,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0115,ok,,
+137,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0116,ok,,
+138,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0117,ok,,
+139,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0118,ok,,
+140,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0119,,,
+141,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0120,,,
+142,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0121,ok,cap,
+143,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0122,merge_prev,shall be with the cap shall is 3 point,
+144,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0123,merge_prev,shall be with the cap shall is 3 point,
+145,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0124,merge_prev,shall be with the cap shall is 3 point,
+146,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0125,merge_prev,shall be with the cap shall is 3 point,
+147,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0126,merge_prev,shall be with the cap shall is 3 point,
+148,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0127,merge_prev,shall be with the cap shall is 3 point,
+149,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0128,merge_prev,shall be with the cap shall is 3 point,
+150,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0129,merge_prev,shall be with the cap shall is 3 point,
+151,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0130,noise,it is the ending for signature part,
+152,COE-CAI-2024-V3-FINAL,COE-CAI-2024-V3-FINAL::0131,noise,it is the ending for signature part,
+153,EU-AI-ACT-2024,EU-AI-ACT-2024::0013,ok,rectical我也觉得可以作为operative，只要忽略掉前面的序言套语 [quoted text removed],yes
+154,EU-AI-ACT-2024,EU-AI-ACT-2024::0027,ok,heading应该是REGULATION (EU) 2024/1689 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 June 2024,
+155,EU-AI-ACT-2024,EU-AI-ACT-2024::0053,ok,,
+156,EU-AI-ACT-2024,EU-AI-ACT-2024::0079,ok,,
+157,EU-AI-ACT-2024,EU-AI-ACT-2024::0105,ok,,
+158,EU-AI-ACT-2024,EU-AI-ACT-2024::0108,ok,,
+159,EU-AI-ACT-2024,EU-AI-ACT-2024::0122,ok,,
+160,EU-AI-ACT-2024,EU-AI-ACT-2024::0127,ok,,
+161,EU-AI-ACT-2024,EU-AI-ACT-2024::0128,ok,,
+162,EU-AI-ACT-2024,EU-AI-ACT-2024::0136,ok,,
+163,EU-AI-ACT-2024,EU-AI-ACT-2024::0149,ok,,
+164,EU-AI-ACT-2024,EU-AI-ACT-2024::0154,ok,,
+165,EU-AI-ACT-2024,EU-AI-ACT-2024::0169,ok,,
+166,EU-AI-ACT-2024,EU-AI-ACT-2024::0207,ok,,
+167,EU-AI-ACT-2024,EU-AI-ACT-2024::0220,ok,,
+168,EU-AI-ACT-2024,EU-AI-ACT-2024::0228,ok,,
+169,EU-AI-ACT-2024,EU-AI-ACT-2024::0247,ok,,
+170,EU-AI-ACT-2024,EU-AI-ACT-2024::0248,ok,,
+171,EU-AI-ACT-2024,EU-AI-ACT-2024::0255,ok,,
+172,EU-AI-ACT-2024,EU-AI-ACT-2024::0258,ok,,
+173,EU-AI-ACT-2024,EU-AI-ACT-2024::0272,merge_prev,"heading应该叫CHAPTER I
+GENERAL PROVISIONS
+Article 1
+Subject matter`
+
+应该和2. This Regulation lays down:都放在一起，不然看不出cap",
+174,EU-AI-ACT-2024,EU-AI-ACT-2024::0347,ok,heading shall be Article 3 Definitions,
+175,EU-AI-ACT-2024,EU-AI-ACT-2024::0356,ok,heading shall be Article 3 Definitions,
+176,EU-AI-ACT-2024,EU-AI-ACT-2024::0379,ok,"和下面的abcd也放在一起
+
+cap
+
+heading shall be CHAPTER II
+PROHIBITED AI PRACTICES
+Article 5
+Prohibited AI practices",
+177,EU-AI-ACT-2024,EU-AI-ACT-2024::0380,merge_prev,shall be with the cap shall is 3 point,
+178,EU-AI-ACT-2024,EU-AI-ACT-2024::0381,merge_prev,shall be with the cap shall is 3 point,
+179,EU-AI-ACT-2024,EU-AI-ACT-2024::0382,merge_prev,shall be with the cap shall is 3 point,
+180,EU-AI-ACT-2024,EU-AI-ACT-2024::0383,merge_prev,shall be with the cap shall is 3 point,
+181,EU-AI-ACT-2024,EU-AI-ACT-2024::0384,merge_prev,shall be with the cap shall is 3 point,
+182,EU-AI-ACT-2024,EU-AI-ACT-2024::0385,merge_prev,shall be with the cap shall is 3 point,
+183,EU-AI-ACT-2024,EU-AI-ACT-2024::0386,merge_prev,shall be with the cap shall is 3 point,
+184,EU-AI-ACT-2024,EU-AI-ACT-2024::0387,merge_prev,shall be with the cap shall is 3 point,
+185,EU-AI-ACT-2024,EU-AI-ACT-2024::0388,merge_prev,shall be with the cap shall is 3 point,
+186,EU-AI-ACT-2024,EU-AI-ACT-2024::0389,merge_prev,shall be with the cap shall is 3 point,
+187,EU-AI-ACT-2024,EU-AI-ACT-2024::0390,merge_prev,shall be with the cap shall is 3 point,
+188,EU-AI-ACT-2024,EU-AI-ACT-2024::0391,merge_prev,shall be with the cap shall is 3 point,
+189,EU-AI-ACT-2024,EU-AI-ACT-2024::0392,merge_prev,shall be with the cap shall is 3 point,
+190,EU-AI-ACT-2024,EU-AI-ACT-2024::0393,ok,heading shall be Article 3 Definitions,
+191,EU-AI-ACT-2024,EU-AI-ACT-2024::0394,ok,"there shall be 2 bfore the clause
+
+cap",
+192,EU-AI-ACT-2024,EU-AI-ACT-2024::0395,merge_prev,shall be with the cap shall is 3 point,
+193,EU-AI-ACT-2024,EU-AI-ACT-2024::0396,merge_prev,shall be with the cap shall is 3 point,
+194,EU-AI-ACT-2024,EU-AI-ACT-2024::0397,merge_prev,shall be with the cap shall is 3 point,
+195,EU-AI-ACT-2024,EU-AI-ACT-2024::0398,ok,there shall be 3 bfore the clause,
+196,EU-AI-ACT-2024,EU-AI-ACT-2024::0399,merge_prev,shall be with paragraph 3 (its lead-in) [quoted text removed],yes
+197,EU-AI-ACT-2024,EU-AI-ACT-2024::0400,ok,there shall be 4 bfore the clause,
+198,EU-AI-ACT-2024,EU-AI-ACT-2024::0401,ok,there shall be 5 bfore the clause,
+199,EU-AI-ACT-2024,EU-AI-ACT-2024::0402,ok,there shall be 6 bfore the clause,
+200,EU-AI-ACT-2024,EU-AI-ACT-2024::0403,ok,there shall be 7 bfore the clause,
+201,EU-AI-ACT-2024,EU-AI-ACT-2024::0404,ok,there shall be 8 bfore the clause,
+202,EU-AI-ACT-2024,EU-AI-ACT-2024::0405,ok,"heading shall be CHAPTER III
+HIGH-RISK AI SYSTEMS
+SECTION 1
+Classification of AI systems as high-risk
+Article 6
+Classification rules for high-risk AI systems",
+203,EU-AI-ACT-2024,EU-AI-ACT-2024::0410,merge_prev,shall be with paragraph 3 (its lead-in) [quoted text removed],yes
+204,EU-AI-ACT-2024,EU-AI-ACT-2024::0415,merge_prev,shall be with paragraph 3 (its lead-in) [quoted text removed],yes
+205,EU-AI-ACT-2024,EU-AI-ACT-2024::0453,merge_prev,shall be with paragraph 5 (its lead-in) [quoted text removed],yes
+206,EU-AI-ACT-2024,EU-AI-ACT-2024::0457,wrong_heading,"heading shall be Article 9
+Risk management system
+
+there shall be 6 bfore the clause
+",
+207,EU-AI-ACT-2024,EU-AI-ACT-2024::0471,merge_prev,shall be with paragraph 2 (its lead-in) [quoted text removed],yes
+208,EU-AI-ACT-2024,EU-AI-ACT-2024::0473,wrong_heading,"Article 10 Data and data governance
+
+there shall be 4 before the clause",
+209,EU-AI-ACT-2024,EU-AI-ACT-2024::0540,merge_prev,"heading shall be SECTION 3
+Obligations of providers and deployers of high-risk AI systems and other parties
+Article 16
+Obligations of providers of hig [quoted text removed]",yes
+210,EU-AI-ACT-2024,EU-AI-ACT-2024::0566,merge_prev,shall be with paragraph 1 (its lead-in) [quoted text removed],yes
+211,EU-AI-ACT-2024,EU-AI-ACT-2024::0608,merge_prev,shall be with paragraph 1 (its lead-in) [quoted text removed],yes
+212,EU-AI-ACT-2024,EU-AI-ACT-2024::0615,merge_prev,shall be with paragraph 4 (its lead-in) [quoted text removed],yes
+213,EU-AI-ACT-2024,EU-AI-ACT-2024::0625,ok,there shall be 7 before the clause,
+214,EU-AI-ACT-2024,EU-AI-ACT-2024::0635,ok,there shall be 11 before the clause,
+215,EU-AI-ACT-2024,EU-AI-ACT-2024::0751,merge_prev,shall be with paragraph 4 (its lead-in) [quoted text removed],yes
+216,EU-AI-ACT-2024,EU-AI-ACT-2024::0855,merge_prev,there is still a sentence of the text attached here [quoted text removed],yes
+217,EU-AI-ACT-2024,EU-AI-ACT-2024::0866,ok,"there shall be 5. bfore the clause
+
+heading shall be Article 57
+AI regulatory sandboxes",
+218,EU-AI-ACT-2024,EU-AI-ACT-2024::0885,wrong_heading,"heading shall be Article 58
+Detailed arrangements for, and functioning of, AI regulatory sandboxes
+
+there shall be 1. before the clause",
+219,EU-AI-ACT-2024,EU-AI-ACT-2024::0899,merge_prev,shall be with paragraph 2 (its lead-in) [quoted text removed],yes
+220,EU-AI-ACT-2024,EU-AI-ACT-2024::0935,merge_prev,shall be with paragraph 4 (its lead-in) [quoted text removed],yes
+221,EU-AI-ACT-2024,EU-AI-ACT-2024::1044,wrong_heading,"there shall be 5. before the clause
+
+heading Article 71
+EU database for high-risk AI systems listed in Annex III",
+222,EU-AI-ACT-2024,EU-AI-ACT-2024::1125,wrong_heading,"there shall be 1. before the clause
+
+heading Article 80
+Procedure for dealing with AI systems classified by the provider as non-high-risk in applicati [quoted text removed]",yes
+223,EU-AI-ACT-2024,EU-AI-ACT-2024::1180,merge_prev,shall be with paragraph 1 (its lead-in) [quoted text removed],yes
+224,EU-AI-ACT-2024,EU-AI-ACT-2024::1230,merge_prev,shall be with paragraph 4 (its lead-in) [quoted text removed],yes
+225,EU-AI-ACT-2024,EU-AI-ACT-2024::1265,merge_prev,shall be with paragraph 1 (its lead-in) [quoted text removed],yes
+226,EU-AI-ACT-2024,EU-AI-ACT-2024::1315,noise,it is the foodnote,
+227,EU-AI-ACT-2024,EU-AI-ACT-2024::1319,merge_prev,shall be with paragraph 2 (its lead-in) [quoted text removed],yes
+228,EU-AI-ACT-2024,EU-AI-ACT-2024::1357,noise,it is the foodnote,
+229,EU-AI-ACT-2024,EU-AI-ACT-2024::1369,annex,"heading shall be ANNEX II
+List of criminal offences referred to in Article 5(1), first subparagraph, point (h)(iii)",
+230,EU-AI-ACT-2024,EU-AI-ACT-2024::1372,annex,"heading shall be ANNEX II
+List of criminal offences referred to in Article 5(1), first subparagraph, point (h)(iii)",
+231,EU-AI-ACT-2024,EU-AI-ACT-2024::1418,annex,,
+232,EU-AI-ACT-2024,EU-AI-ACT-2024::1422,annex,,
+233,EU-AI-ACT-2024,EU-AI-ACT-2024::1441,annex,,
+234,EU-AI-ACT-2024,EU-AI-ACT-2024::1448,annex,,
+235,EU-AI-ACT-2024,EU-AI-ACT-2024::1455,annex,,
+236,EU-AI-ACT-2024,EU-AI-ACT-2024::1458,annex,,
+237,EU-AI-ACT-2024,EU-AI-ACT-2024::1474,annex,,
+238,EU-AI-ACT-2024,EU-AI-ACT-2024::1486,annex,,
+239,EU-AI-ACT-2024,EU-AI-ACT-2024::1493,annex,,
+240,EU-AI-ACT-2024,EU-AI-ACT-2024::1506,annex,,
+241,EU-AI-ACT-2024,EU-AI-ACT-2024::1514,annex,,
+242,EU-AI-ACT-2024,EU-AI-ACT-2024::1532,annex,,
+243,EU-AI-ACT-2024,EU-AI-ACT-2024::1554,annex,"heading shall be ANNEX XI
+Technical documentation referred to in Article 53(1), point (a) — technical documentation for
+providers of general-purpose AI models",

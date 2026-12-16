@@ -1,0 +1,359 @@
+# Source registry for `aigov scrape`
+#
+# Three source kinds:
+#   documents   fixed list of URLs with full metadata (most reliable)
+#   page_links  a seed page; every link matching the patterns is downloaded
+#   manual      sites whose robots.txt forbids automated access, or that need
+#               a login. `aigov scrape` writes these to manual_downloads.csv;
+#               save each file under the given name and rerun to register it.
+#
+# verify: true  = URL or date not yet checked against the document itself.
+#                 Check the cover page and correct this file before analysis.
+#
+# Last reviewed: 2026-10-23. Dates of all manually downloaded files checked against cover pages.
+
+defaults:
+  language: en
+
+sources:
+
+  # ------------------------------------------------------------------ GDC
+  gdc:
+    title: "Global Digital Compact: negotiation drafts and adopted text"
+    kind: documents
+    mechanism_id: UN_GDC
+    variable_pool: DV
+    documents:
+      - doc_id: UN-GDC-2024-V1-ZD
+        url: https://www.un.org/techenvoy/sites/www.un.org.techenvoy/files/Global_Digital_Compact_Zero_Draft.pdf
+        doc_type: draft
+        stage: zero_draft
+        version_order: 1
+        date: 2024-04-01
+        verify: false
+      - doc_id: UN-GDC-2024-V2-R1
+        url: https://www.un.org/techenvoy/sites/www.un.org.techenvoy/files/Global_Digital_Compact_Rev_1.pdf
+        doc_type: draft
+        stage: rev1
+        version_order: 2
+        date: 2024-05-15
+        verify: false
+      - doc_id: UN-GDC-2024-V3-R2
+        url: https://www.un.org/techenvoy/sites/www.un.org.techenvoy/files/GlobalDigitalCompact_rev2.pdf
+        doc_type: draft
+        stage: rev2
+        version_order: 3
+        date: 2024-06-26
+        verify: false
+      - doc_id: UN-GDC-2024-V4-R3
+        url: https://www.un.org/techenvoy/sites/www.un.org.techenvoy/files/general/GDC_Rev_3_silence_procedure.pdf
+        doc_type: draft
+        stage: rev3_silence
+        version_order: 4
+        date: 2024-07-11
+        verify: false
+        note: "Rev.3 as placed under silence procedure (cover: 11 July 2024)"
+      - doc_id: UN-GDC-2024-V5-FINAL
+        url: https://www.un.org/global-digital-compact/sites/default/files/2024-09/Global%20Digital%20Compact%20-%20English_0.pdf
+        doc_type: final
+        stage: final
+        version_order: 5
+        date: 2024-09-22
+        verify: false
+
+  # ------------------------------------------------------ Council of Europe
+  coe_convention:
+    title: "Council of Europe Framework Convention on AI (CETS 225): drafts and final text"
+    kind: documents
+    mechanism_id: COE_AI_CONVENTION
+    variable_pool: DV
+    documents:
+      - doc_id: COE-CAI-2023-V1-RZD
+        url: https://rm.coe.int/cai-2023-01-revised-zero-draft-framework-convention-public/1680aa193f
+        doc_type: draft
+        stage: revised_zero_draft
+        version_order: 1
+        date: 2023-01-06
+        verify: false
+      - doc_id: COE-CAI-2023-V2-CWD
+        url: https://rm.coe.int/cai-2023-18-consolidated-working-draft-framework-convention/1680abde66
+        doc_type: draft
+        stage: consolidated_working_draft
+        version_order: 2
+        date: 2023-07-07
+        verify: false
+      - doc_id: COE-CAI-2024-V3-FINAL
+        url: https://rm.coe.int/1680afae3c
+        doc_type: final
+        stage: final
+        version_order: 3
+        date: 2024-05-17
+        verify: false
+      - doc_id: COE-CAI-2024-EXPLANATORY
+        url: https://rm.coe.int/1680afae67
+        doc_type: explanatory_report
+        variable_pool: CONTEXT
+        stage: final
+        date: 2024-05-17
+        verify: false
+
+  coe_cai_meetings:
+    title: "Committee on AI (CAI): plenary meeting reports and lists of participants"
+    kind: page_links
+    seed: https://www.coe.int/en/web/artificial-intelligence/cai
+    mechanism_id: COE_AI_CONVENTION
+    variable_pool: PROCESS
+    doc_type: meeting_report
+    id_prefix: COE-CAI-MTG
+    text_pattern: "^meeting report$|^list of participants$"
+    exclude_pattern: "cai-bu-"           # skip Bureau reports
+    doc_type_by_text:
+      "list of participants": participants_list
+    verify: false
+
+  # --------------------------------------------------------------------- G7
+  g7_hiroshima:
+    title: "G7 Hiroshima AI Process and 2023 leaders' communique"
+    kind: documents
+    mechanism_id: G7_HAIP
+    variable_pool: DV
+    documents:
+      - doc_id: G7-2023-HAIP-STATEMENT
+        url: https://www.g7.utoronto.ca/summit/2023hiroshima/231030-ai.html
+        doc_type: final
+        stage: final
+        date: 2023-10-30
+        verify: false
+      - doc_id: G7-2023-HAIP-PRINCIPLES
+        url: https://www.g7.utoronto.ca/summit/2023hiroshima/231030-ai-principles.html
+        doc_type: final
+        stage: final
+        date: 2023-10-30
+        verify: false
+      - doc_id: G7-2023-HAIP-CODE
+        url: https://www.g7.utoronto.ca/summit/2023hiroshima/231030-ai-code-of-conduct.html
+        doc_type: final
+        stage: final
+        date: 2023-10-30
+        verify: false
+      - doc_id: G7-2023-COMMUNIQUE
+        url: https://www.g7.utoronto.ca/summit/2023hiroshima/230520-communique.html
+        mechanism_id: G7_SUMMIT
+        doc_type: final
+        stage: final
+        date: 2023-05-20
+        verify: false
+
+  g7_summits_ai:
+    title: "Other G7 summits: AI-related leaders' documents"
+    kind: page_links
+    seeds:
+      - https://www.g7.utoronto.ca/summit/2024apulia/
+      - https://www.g7.utoronto.ca/summit/2025kananaskis/
+    mechanism_id: G7_SUMMIT
+    variable_pool: DV
+    doc_type: final
+    id_prefix: G7-SUMMIT
+    url_pattern: "g7\\.utoronto\\.ca/summit/20\\d\\d"
+    text_pattern: "artificial intelligence|\\bAI\\b|digital|communiqu"
+    max_docs: 15
+    verify: true
+
+  # -------------------------------------------------------------- AI summits
+  ai_summits:
+    title: "AI summit declarations (Bletchley, Seoul, Paris)"
+    kind: documents
+    variable_pool: DV
+    doc_type: final
+    documents:
+      - doc_id: SUMMIT-2023-BLETCHLEY
+        url: https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023
+        mechanism_id: AI_SUMMIT_BLETCHLEY
+        stage: final
+        date: 2023-11-01
+        verify: false
+      - doc_id: SUMMIT-2024-SEOUL
+        url: https://www.gov.uk/government/publications/seoul-declaration-for-safe-innovative-and-inclusive-ai-ai-seoul-summit-2024/seoul-declaration-for-safe-innovative-and-inclusive-ai-by-participants-attending-the-leaders-session-ai-seoul-summit-21-may-2024
+        mechanism_id: AI_SUMMIT_SEOUL
+        stage: final
+        date: 2024-05-21
+        verify: false
+      - doc_id: SUMMIT-2025-PARIS
+        url: https://www.stjornarradid.is/library/09-Sendirad/Paris/Statement%20on%20inclusive%20and%20sustainable%20AI%20for%20the%20pepople%20and%20the%20planet.pdf
+        mechanism_id: AI_SUMMIT_PARIS
+        stage: final
+        date: 2025-02-11
+        verify: false
+        note: "Text PDF published by the Government of Iceland (signatory), incl. 63 signatories; elysee.fr original returned HTTP 520 on 2026-10-19"
+
+  # ------------------------------------------- manual: robots.txt disallows
+  un_resolutions:
+    title: "UN General Assembly AI resolutions (UN Digital Library disallows automated access)"
+    kind: manual
+    variable_pool: DV
+    portal: https://digitallibrary.un.org/
+    documents:
+      - doc_id: UN-A-78-L49
+        symbol: A/78/L.49
+        mechanism_id: UNGA_RES_78_265
+        doc_type: draft
+        stage: draft
+        version_order: 1
+        date: 2024-03-11
+        verify: false
+      - doc_id: UN-A-RES-78-265
+        symbol: A/RES/78/265
+        mechanism_id: UNGA_RES_78_265
+        doc_type: final
+        stage: final
+        version_order: 2
+        date: 2024-03-21
+        verify: false
+      - doc_id: UN-A-78-L86
+        symbol: A/78/L.86
+        mechanism_id: UNGA_RES_78_311
+        doc_type: draft
+        stage: draft
+        version_order: 1
+        date: 2024-06-25
+        verify: false
+      - doc_id: UN-A-RES-78-311
+        symbol: A/RES/78/311
+        mechanism_id: UNGA_RES_78_311
+        doc_type: final
+        stage: final
+        version_order: 2
+        date: 2024-07-01
+        verify: false
+      - doc_id: UN-A-RES-79-325
+        symbol: A/RES/79/325
+        mechanism_id: UN_AI_PANEL_DIALOGUE
+        doc_type: final
+        stage: final
+        date: 2025-08-26
+        verify: false
+        note: "Scientific Panel and Global Dialogue on AI Governance (draft A/79/L.118)"
+
+  oecd:
+    title: "OECD Recommendation on AI (use your existing OECD scraper or download manually)"
+    kind: manual
+    variable_pool: DV
+    portal: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449
+    documents:
+      # 2019 original text not available on the OECD page (2026-10-23); only the
+      # current consolidated version (amended 2023, 2024) is in the corpus.
+      # - doc_id: OECD-LEGAL-0449-2019
+      #   mechanism_id: OECD_AI_PRINCIPLES
+      #   doc_type: final
+      #   stage: original
+      #   version_order: 1
+      #   date: 2019-05-22
+      #   verify: false
+      - doc_id: OECD-LEGAL-0449-2024
+        mechanism_id: OECD_AI_PRINCIPLES
+        doc_type: final
+        stage: amended
+        version_order: 2
+        date: 2024-05-03
+        verify: false
+
+  # ------------------------------------------- expansion 2026-11-21 (new organisations)
+  # Sealed for test set C (decision D29): these documents are NOT used to develop
+  # rules v0.3 or to train the classifier; C draws about 40 clauses from them.
+  # Sites that disallow automated access in robots.txt are moved to
+  # manual_downloads.csv automatically by `aigov scrape run`.
+  unesco:
+    title: "UNESCO Recommendation on the Ethics of AI"
+    kind: documents
+    variable_pool: DV
+    batch: expansion_2026_11
+    documents:
+      - doc_id: UNESCO-REC-AI-2021
+        url: https://unesdoc.unesco.org/ark:/48223/pf0000381137
+        mechanism_id: UNESCO_REC_AI
+        doc_type: final
+        stage: final
+        date: 2021-11-23
+        holdout: C
+        verify: true
+        note: "Recommendation on the Ethics of Artificial Intelligence, adopted by the General Conference (41st session). unesdoc may require manual download: save the English PDF."
+
+  asean:
+    title: "ASEAN Guide on AI Governance and Ethics"
+    kind: documents
+    variable_pool: DV
+    batch: expansion_2026_11
+    documents:
+      - doc_id: ASEAN-AI-GUIDE-2024
+        url: https://asean.org/wp-content/uploads/2024/02/ASEAN-Guide-on-AI-Governance-and-Ethics_beautified_201223_v2.pdf
+        mechanism_id: ASEAN_AI_GUIDE
+        doc_type: final
+        stage: final
+        date: 2024-02-02
+        holdout: C
+        verify: true
+        note: "ASEAN Guide on AI Governance and Ethics; date = endorsement at the 4th ASEAN Digital Ministers' Meeting (check cover)"
+
+  african_union:
+    title: "African Union Continental AI Strategy"
+    kind: documents
+    variable_pool: DV
+    batch: expansion_2026_11
+    documents:
+      - doc_id: AU-AI-STRATEGY-2024
+        url: https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf
+        mechanism_id: AU_AI_STRATEGY
+        doc_type: final
+        stage: final
+        date: 2024-07-19
+        holdout: C
+        verify: true
+        note: "Continental Artificial Intelligence Strategy, endorsed by the AU Executive Council, July 2024 (check exact date)"
+
+  brics:
+    title: "BRICS Leaders' Statement on the Global Governance of AI"
+    kind: documents
+    variable_pool: DV
+    batch: expansion_2026_11
+    documents:
+      - doc_id: BRICS-AI-STATEMENT-2025
+        url: https://brics.br/en/documents/presidency-documents/250706_brics_ggai_declarationfinal.pdf/@@download/file
+        mechanism_id: BRICS_AI_STATEMENT
+        doc_type: final
+        stage: final
+        date: 2025-07-06
+        holdout: C
+        verify: true
+        note: "BRICS Leaders' Statement on the Global Governance of Artificial Intelligence, Rio de Janeiro"
+
+  eu:
+    title: "EU Artificial Intelligence Act"
+    kind: documents
+    variable_pool: DV
+    batch: expansion_2026_11
+    documents:
+      - doc_id: EU-AI-ACT-2024
+        url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401689
+        mechanism_id: EU_AI_ACT
+        doc_type: final
+        stage: final
+        date: 2024-06-13
+        holdout: C
+        verify: true
+        note: "Regulation (EU) 2024/1689 as published in OJ L 12.7.2024 (original text, not the 2026 consolidated version). Test set C samples only Article 5 and Chapter III (high-risk obligations)."
+
+  china:
+    title: "China: Global AI Governance Initiative"
+    kind: documents
+    variable_pool: DV
+    batch: expansion_2026_11
+    documents:
+      - doc_id: CN-GAIGI-2023
+        url: https://www.mfa.gov.cn/eng/zy/gb/202405/P020231020384763963543.pdf
+        mechanism_id: CN_GAIGI
+        doc_type: final
+        stage: final
+        date: 2023-10-18
+        holdout: C
+        verify: true
+        note: "Global AI Governance Initiative (English text, Ministry of Foreign Affairs)"

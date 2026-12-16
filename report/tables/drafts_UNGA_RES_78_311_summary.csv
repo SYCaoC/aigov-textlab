@@ -1,0 +1,2 @@
+﻿mechanism_id,step,from_doc,to_doc,from_stage,to_stage,n_from,n_to,unchanged,modified,deleted,added,softened,hardened,mixed,softening_index,binding_deleted,binding_added,mean_modal_from,mean_modal_to,share_binding_from,share_binding_to,hedges_from,hedges_to
+UNGA_RES_78_311,1,UN-A-78-L86,UN-A-RES-78-311,draft,final,16,17,15,0,1,2,0,0,0,,0,0,1.062,1.0,0.062,0.059,8,8

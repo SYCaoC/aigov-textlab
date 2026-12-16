@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AIGov TextLab: A Python Toolkit for Analysing Legal Obligation and Policy Language in Global AI Governance Documents"
+type: software
+authors:
+  - family-names: CAO
+    given-names: Shuyu
+    orcid: "https://orcid.org/0009-0000-2215-0585"
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/SYCaoC/aigov-textlab"
+abstract: >-
+  AIGov TextLab converts official AI governance texts into clauses and scores how strongly
+  each clause obliges actors to act (0 none, 1 exhortation, 2 commitment, 3 binding),
+  following a published coding manual. It includes the clause segmenter, the obligation
+  dictionary (v0.2, selected on held-out test data), the coding manual, and text-free
+  hand-coded validation labels.
+keywords:
+  - artificial intelligence governance
+  - international law
+  - text as data
+  - legalization
+  - deontic modality
+  - content analysis

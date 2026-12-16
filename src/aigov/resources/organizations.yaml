@@ -1,0 +1,70 @@
+# Which organisation (forum) each mechanism belongs to.
+#
+# Used by the warehouse to add `organization` and `forum_type` to the documents
+# table, so every analysis can compare across organisations.
+#
+# Matching: a mechanism_id is matched against the `prefix` of each entry, longest
+# prefix first. Add one entry per new organisation when the corpus grows.
+#
+# forum_type
+#   universal_io   universal intergovernmental organisation (UN system)
+#   regional_io    regional organisation with a secretariat and legal acts (CoE, EU, AU, ASEAN)
+#   club           restricted-membership forum without a treaty base (G7, G20, BRICS, OECD*)
+#   summit         ad hoc summit series hosted by governments (AI Safety / Action Summits)
+#   (*) OECD is a treaty-based IO with restricted membership; coded `club` for its membership logic.
+
+organizations:
+  - prefix: UNGA_
+    organization: UN
+    forum_type: universal_io
+  - prefix: UN_
+    organization: UN
+    forum_type: universal_io
+  - prefix: UNESCO_
+    organization: UNESCO
+    forum_type: universal_io
+  - prefix: ITU_
+    organization: ITU
+    forum_type: universal_io
+  - prefix: WHO_
+    organization: WHO
+    forum_type: universal_io
+  - prefix: COE_
+    organization: Council of Europe
+    forum_type: regional_io
+  - prefix: EU_
+    organization: European Union
+    forum_type: regional_io
+  - prefix: AU_
+    organization: African Union
+    forum_type: regional_io
+  - prefix: ASEAN_
+    organization: ASEAN
+    forum_type: regional_io
+  - prefix: OECD_
+    organization: OECD
+    forum_type: club
+  - prefix: GPAI_
+    organization: OECD
+    forum_type: club
+  - prefix: G7_
+    organization: G7
+    forum_type: club
+  - prefix: G20_
+    organization: G20
+    forum_type: club
+  - prefix: BRICS_
+    organization: BRICS
+    forum_type: club
+  - prefix: SCO_
+    organization: SCO
+    forum_type: club
+  - prefix: NATO_
+    organization: NATO
+    forum_type: regional_io
+  - prefix: AI_SUMMIT_
+    organization: AI Summits
+    forum_type: summit
+  - prefix: CN_
+    organization: China
+    forum_type: state

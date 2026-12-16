@@ -1,0 +1,244 @@
+check_id,doc_id,seg_status,new_clause_id,new_type,new_heading,new_para,new_cap_id,resolution
+1,SUMMIT-2023-BLETCHLEY,noise,SUMMIT-2023-BLETCHLEY::0001,noise,,,,fixed
+2,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0002,operative,,,,operative
+3,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0003,operative,,,,operative
+4,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0004,operative,,,,operative
+5,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0005,operative,,,,operative
+6,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0006,operative,,,,operative
+7,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0007,operative,,,,operative
+8,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0008,operative,,,,operative
+9,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0009,operative,,,,operative
+10,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0010,operative,,,SUMMIT-2023-BLETCHLEY::0009,operative
+11,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0011,operative,,,SUMMIT-2023-BLETCHLEY::0009,operative
+12,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0012,operative,,,,operative
+13,SUMMIT-2023-BLETCHLEY,ok,SUMMIT-2023-BLETCHLEY::0013,operative,,,,operative
+14,SUMMIT-2023-BLETCHLEY,noise,SUMMIT-2023-BLETCHLEY::0014,noise,,,,fixed
+15,SUMMIT-2023-BLETCHLEY,noise,SUMMIT-2023-BLETCHLEY::0030,noise,,,SUMMIT-2023-BLETCHLEY::0014,fixed
+16,SUMMIT-2023-BLETCHLEY,noise,SUMMIT-2023-BLETCHLEY::0034,noise,,,SUMMIT-2023-BLETCHLEY::0014,fixed
+17,SUMMIT-2023-BLETCHLEY,noise,SUMMIT-2023-BLETCHLEY::0041,noise,,,SUMMIT-2023-BLETCHLEY::0014,fixed
+18,SUMMIT-2023-BLETCHLEY,noise,SUMMIT-2023-BLETCHLEY::0042,noise,,,SUMMIT-2023-BLETCHLEY::0014,fixed
+19,SUMMIT-2023-BLETCHLEY,noise,SUMMIT-2023-BLETCHLEY::0043,noise,,,SUMMIT-2023-BLETCHLEY::0014,fixed
+20,SUMMIT-2023-BLETCHLEY,noise,SUMMIT-2023-BLETCHLEY::0044,noise,,,,fixed
+21,SUMMIT-2023-BLETCHLEY,noise,SUMMIT-2023-BLETCHLEY::0045,noise,,,,fixed
+22,COE-CAI-2024-V3-FINAL,noise,COE-CAI-2024-V3-FINAL::0001,noise,,,,fixed
+23,COE-CAI-2024-V3-FINAL,noise,COE-CAI-2024-V3-FINAL::0002,noise,,,,fixed
+24,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0003,preamble,,,,preamble
+25,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0004,preamble,,,,preamble
+26,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0005,preamble,,,,preamble
+27,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0006,preamble,,,,preamble
+28,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0007,preamble,,,,preamble
+29,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0008,preamble,,,,preamble
+30,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0009,preamble,,,,preamble
+31,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0010,preamble,,,,preamble
+32,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0011,preamble,,,,preamble
+33,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0012,preamble,,,,preamble
+34,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0013,preamble,,,,preamble
+35,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0014,preamble,,,,preamble
+36,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0015,preamble,,,,preamble
+37,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0016,preamble,,,,preamble
+38,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0017,preamble,,,,preamble
+39,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0018,preamble,,,,preamble
+40,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0019,preamble,,,,preamble
+41,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0020,preamble,,,,preamble
+42,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0021,preamble,,,,preamble
+43,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0022,operative,Article 1 – Object and purpose,1,,operative
+44,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0023,operative,Article 1 – Object and purpose,2,,operative
+45,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0024,operative,Article 1 – Object and purpose,3,,operative
+46,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0025,operative,Article 2 – Definition of artificial intelligence systems,,,operative
+47,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0026,operative,Article 3 – Scope,1,,operative
+48,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0027,operative,Article 3 – Scope,1,COE-CAI-2024-V3-FINAL::0026,operative
+49,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0028,operative,Article 3 – Scope,1,COE-CAI-2024-V3-FINAL::0026,operative
+50,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0029,operative,Article 3 – Scope,1,,kept with paragraph number
+51,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0030,operative,Article 3 – Scope,1,,kept with paragraph number
+52,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0031,operative,Article 3 – Scope,2,,operative
+53,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0032,operative,Article 3 – Scope,3,,operative
+54,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0033,operative,Article 3 – Scope,4,,operative
+55,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0034,operative,Article 4 – Protection of human rights,,,operative
+56,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0035,operative,Article 5 – Integrity of democratic processes and respect for the rule of law,1,,operative
+57,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0036,operative,Article 5 – Integrity of democratic processes and respect for the rule of law,2,,operative
+58,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0037,operative,Article 6 – General approach,,,operative
+59,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0038,operative,Article 7 – Human dignity and individual autonomy,,,operative
+60,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0039,operative,Article 8 – Transparency and oversight,,,operative
+61,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0040,operative,Article 9 – Accountability and responsibility,,,operative
+62,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0041,operative,Article 10 – Equality and non-discrimination,1,,operative
+63,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0042,operative,Article 10 – Equality and non-discrimination,2,,operative
+64,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0043,operative,Article 11 – Privacy and personal data protection,,,operative
+65,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0044,operative,Article 11 – Privacy and personal data protection,,COE-CAI-2024-V3-FINAL::0043,operative
+66,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0045,operative,Article 11 – Privacy and personal data protection,,COE-CAI-2024-V3-FINAL::0043,operative
+67,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0046,operative,Article 12 – Reliability,,,operative
+68,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0047,operative,Article 13 – Safe innovation,,,operative
+69,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0048,operative,Article 14 – Remedies,1,,operative
+70,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0049,operative,Article 14 – Remedies,2,,operative
+71,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0050,operative,Article 14 – Remedies,2,COE-CAI-2024-V3-FINAL::0049,linked to lead-in
+72,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0051,operative,Article 14 – Remedies,2,COE-CAI-2024-V3-FINAL::0049,linked to lead-in
+73,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0052,operative,Article 14 – Remedies,2,COE-CAI-2024-V3-FINAL::0049,linked to lead-in
+74,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0053,operative,Article 15 – Procedural safeguards,1,,operative
+75,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0054,operative,Article 15 – Procedural safeguards,2,,operative
+76,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0055,operative,Article 16 – Risk and impact management framework,1,,operative
+77,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0056,operative,Article 16 – Risk and impact management framework,2,,operative
+78,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0057,operative,Article 16 – Risk and impact management framework,2,COE-CAI-2024-V3-FINAL::0056,linked to lead-in
+79,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0058,operative,Article 16 – Risk and impact management framework,2,COE-CAI-2024-V3-FINAL::0056,linked to lead-in
+80,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0059,operative,Article 16 – Risk and impact management framework,2,COE-CAI-2024-V3-FINAL::0056,linked to lead-in
+81,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0060,operative,Article 16 – Risk and impact management framework,2,COE-CAI-2024-V3-FINAL::0056,linked to lead-in
+82,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0061,operative,Article 16 – Risk and impact management framework,2,COE-CAI-2024-V3-FINAL::0056,linked to lead-in
+83,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0062,operative,Article 16 – Risk and impact management framework,2,COE-CAI-2024-V3-FINAL::0056,linked to lead-in
+84,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0063,operative,Article 16 – Risk and impact management framework,2,COE-CAI-2024-V3-FINAL::0056,linked to lead-in
+85,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0064,operative,Article 16 – Risk and impact management framework,3,,operative
+86,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0065,operative,Article 16 – Risk and impact management framework,4,,operative
+87,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0066,operative,Article 17 – Non-discrimination,,,operative
+88,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0067,operative,Article 18 – Rights of persons with disabilities and of children,,,operative
+89,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0068,operative,Article 19 – Public consultation,,,operative
+90,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0069,operative,Article 20 – Digital literacy and skills,,,operative
+91,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0070,operative,Article 21 – Safeguard for existing human rights,,,operative
+92,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0071,operative,Article 22 – Wider protection,,,operative
+93,COE-CAI-2024-V3-FINAL,noise,,,,,,dropped
+94,COE-CAI-2024-V3-FINAL,noise,,,,,,dropped
+95,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0072,operative,Article 23 – Conference of the Parties,1,,operative
+96,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0073,operative,Article 23 – Conference of the Parties,2,,operative
+97,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0074,operative,Article 23 – Conference of the Parties,2,COE-CAI-2024-V3-FINAL::0073,linked to lead-in
+98,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0075,operative,Article 23 – Conference of the Parties,2,COE-CAI-2024-V3-FINAL::0073,linked to lead-in
+99,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0076,operative,Article 23 – Conference of the Parties,2,COE-CAI-2024-V3-FINAL::0073,linked to lead-in
+100,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0077,operative,Article 23 – Conference of the Parties,2,COE-CAI-2024-V3-FINAL::0073,linked to lead-in
+101,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0078,operative,Article 23 – Conference of the Parties,2,COE-CAI-2024-V3-FINAL::0073,linked to lead-in
+102,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0079,operative,Article 23 – Conference of the Parties,2,COE-CAI-2024-V3-FINAL::0073,linked to lead-in
+103,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0080,operative,Article 23 – Conference of the Parties,3,,operative
+104,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0081,operative,Article 23 – Conference of the Parties,4,,operative
+105,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0082,operative,Article 23 – Conference of the Parties,5,,operative
+106,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0083,operative,Article 23 – Conference of the Parties,6,,operative
+107,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0084,operative,Article 23 – Conference of the Parties,7,,operative
+108,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0085,operative,Article 23 – Conference of the Parties,8,,operative
+109,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0086,operative,Article 24 – Reporting obligation,1,,operative
+110,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0087,operative,Article 24 – Reporting obligation,2,,operative
+111,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0088,operative,Article 25 – International co-operation,1,,operative
+112,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0089,operative,Article 25 – International co-operation,2,,operative
+113,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0090,operative,Article 25 – International co-operation,3,,operative
+114,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0091,operative,Article 26 – Effective oversight mechanisms,1,,operative
+115,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0092,operative,Article 26 – Effective oversight mechanisms,2,,operative
+116,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0093,operative,Article 26 – Effective oversight mechanisms,3,,operative
+117,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0094,operative,Article 26 – Effective oversight mechanisms,4,,operative
+118,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0095,operative,Article 27 – Effects of the Convention,1,,operative
+119,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0096,operative,Article 27 – Effects of the Convention,2,,operative
+120,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0097,operative,Article 28 – Amendments,1,,operative
+121,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0098,operative,Article 28 – Amendments,2,,operative
+122,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0099,operative,Article 28 – Amendments,3,,operative
+123,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0100,operative,Article 28 – Amendments,4,,operative
+124,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0101,operative,Article 28 – Amendments,5,,operative
+125,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0102,operative,Article 28 – Amendments,6,,operative
+126,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0103,operative,Article 29 – Dispute settlement,,,operative
+127,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0104,operative,Article 30 – Signature and entry into force,1,,operative
+128,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0105,operative,Article 30 – Signature and entry into force,2,,operative
+129,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0106,operative,Article 30 – Signature and entry into force,3,,operative
+130,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0107,operative,Article 30 – Signature and entry into force,4,,operative
+131,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0108,operative,Article 31 – Accession,1,,operative
+132,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0109,operative,Article 31 – Accession,2,,operative
+133,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0110,operative,Article 32 – Territorial application,1,,operative
+134,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0111,operative,Article 32 – Territorial application,2,,operative
+135,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0112,operative,Article 32 – Territorial application,3,,operative
+136,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0113,operative,Article 33 – Federal clause,1,,operative
+137,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0114,operative,Article 33 – Federal clause,2,,operative
+138,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0115,operative,Article 34 – Reservations,1,,operative
+139,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0116,operative,Article 34 – Reservations,2,,operative
+140,COE-CAI-2024-V3-FINAL,blank,COE-CAI-2024-V3-FINAL::0117,operative,Article 35 – Denunciation,1,,operative
+141,COE-CAI-2024-V3-FINAL,blank,COE-CAI-2024-V3-FINAL::0118,operative,Article 35 – Denunciation,2,,operative
+142,COE-CAI-2024-V3-FINAL,ok,COE-CAI-2024-V3-FINAL::0119,operative,Article 36 – Notification,,,operative
+143,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0120,operative,Article 36 – Notification,,COE-CAI-2024-V3-FINAL::0119,linked to lead-in
+144,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0121,operative,Article 36 – Notification,,COE-CAI-2024-V3-FINAL::0119,linked to lead-in
+145,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0122,operative,Article 36 – Notification,,COE-CAI-2024-V3-FINAL::0119,linked to lead-in
+146,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0123,operative,Article 36 – Notification,,COE-CAI-2024-V3-FINAL::0119,linked to lead-in
+147,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0124,operative,Article 36 – Notification,,COE-CAI-2024-V3-FINAL::0119,linked to lead-in
+148,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0125,operative,Article 36 – Notification,,COE-CAI-2024-V3-FINAL::0119,linked to lead-in
+149,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0126,operative,Article 36 – Notification,,COE-CAI-2024-V3-FINAL::0119,linked to lead-in
+150,COE-CAI-2024-V3-FINAL,merge_prev,COE-CAI-2024-V3-FINAL::0127,operative,Article 36 – Notification,,COE-CAI-2024-V3-FINAL::0119,linked to lead-in
+151,COE-CAI-2024-V3-FINAL,noise,COE-CAI-2024-V3-FINAL::0128,noise,Article 36 – Notification,,,fixed
+152,COE-CAI-2024-V3-FINAL,noise,COE-CAI-2024-V3-FINAL::0129,noise,Article 36 – Notification,,,fixed
+153,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0013,preamble,,,EU-AI-ACT-2024::0011,preamble (decision)
+154,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0027,preamble,,,EU-AI-ACT-2024::0025,preamble (decision)
+155,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0053,preamble,,,EU-AI-ACT-2024::0042,preamble (decision)
+156,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0079,preamble,,,EU-AI-ACT-2024::0069,preamble (decision)
+157,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0105,preamble,,,EU-AI-ACT-2024::0102,preamble (decision)
+158,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0108,preamble,,,EU-AI-ACT-2024::0102,preamble (decision)
+159,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0122,preamble,,,EU-AI-ACT-2024::0121,preamble (decision)
+160,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0127,preamble,,,EU-AI-ACT-2024::0121,preamble (decision)
+161,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0128,preamble,,,EU-AI-ACT-2024::0121,preamble (decision)
+162,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0136,preamble,,,EU-AI-ACT-2024::0135,preamble (decision)
+163,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0149,preamble,,,EU-AI-ACT-2024::0143,preamble (decision)
+164,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0154,preamble,,,EU-AI-ACT-2024::0143,preamble (decision)
+165,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0169,preamble,,,EU-AI-ACT-2024::0168,preamble (decision)
+166,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0207,preamble,,,EU-AI-ACT-2024::0186,preamble (decision)
+167,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0220,preamble,,,EU-AI-ACT-2024::0219,preamble (decision)
+168,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0228,preamble,,,EU-AI-ACT-2024::0219,preamble (decision)
+169,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0247,preamble,,,EU-AI-ACT-2024::0241,preamble (decision)
+170,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0248,preamble,,,EU-AI-ACT-2024::0241,preamble (decision)
+171,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0255,preamble,,,EU-AI-ACT-2024::0253,preamble (decision)
+172,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0258,preamble,,,EU-AI-ACT-2024::0253,preamble (decision)
+173,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0272,operative,Article 1 – Subject matter,2,EU-AI-ACT-2024::0269,linked to lead-in
+174,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0347,operative,Article 3 – Definitions,,EU-AI-ACT-2024::0298,operative
+175,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0356,operative,Article 3 – Definitions,,EU-AI-ACT-2024::0298,operative
+176,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0379,operative,Article 5 – Prohibited AI practices,1,,operative
+177,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0380,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0379,linked to lead-in
+178,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0380,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0379,linked to lead-in
+179,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0380,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0379,linked to lead-in
+180,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0383,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0382,linked to lead-in
+181,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0383,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0382,linked to lead-in
+182,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0385,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0379,linked to lead-in
+183,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0385,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0379,linked to lead-in
+184,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0385,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0379,linked to lead-in
+185,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0385,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0379,linked to lead-in
+186,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0389,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0379,linked to lead-in
+187,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0390,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0389,linked to lead-in
+188,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0391,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0389,linked to lead-in
+189,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0392,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0389,linked to lead-in
+190,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0393,operative,Article 5 – Prohibited AI practices,1,,operative
+191,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0389,operative,Article 5 – Prohibited AI practices,1,EU-AI-ACT-2024::0379,operative
+192,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0395,operative,Article 5 – Prohibited AI practices,2,EU-AI-ACT-2024::0394,linked to lead-in
+193,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0396,operative,Article 5 – Prohibited AI practices,2,EU-AI-ACT-2024::0394,linked to lead-in
+194,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0397,operative,Article 5 – Prohibited AI practices,2,,kept with paragraph number
+195,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0398,operative,Article 5 – Prohibited AI practices,3,,operative
+196,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0399,operative,Article 5 – Prohibited AI practices,3,,kept with paragraph number
+197,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0400,operative,Article 5 – Prohibited AI practices,4,,operative
+198,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0401,operative,Article 5 – Prohibited AI practices,5,,operative
+199,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0402,operative,Article 5 – Prohibited AI practices,6,,operative
+200,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0403,operative,Article 5 – Prohibited AI practices,7,,operative
+201,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0404,operative,Article 5 – Prohibited AI practices,8,,operative
+202,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0405,operative,Article 6 – Classification rules for high-risk AI systems,1,,operative
+203,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0410,operative,Article 6 – Classification rules for high-risk AI systems,3,,kept with paragraph number
+204,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0415,operative,Article 6 – Classification rules for high-risk AI systems,3,,kept with paragraph number
+205,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0453,operative,Article 9 – Risk management system,5,EU-AI-ACT-2024::0452,linked to lead-in
+206,EU-AI-ACT-2024,wrong_heading,EU-AI-ACT-2024::0457,operative,Article 9 – Risk management system,6,,heading and paragraph restored
+207,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0471,operative,Article 10 – Data and data governance,2,EU-AI-ACT-2024::0463,linked to lead-in
+208,EU-AI-ACT-2024,wrong_heading,EU-AI-ACT-2024::0473,operative,Article 10 – Data and data governance,4,,heading and paragraph restored
+209,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0540,operative,Article 16 – Obligations of providers of high-risk AI systems,,EU-AI-ACT-2024::0534,linked to lead-in
+210,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0566,operative,Article 18 – Documentation keeping,1,EU-AI-ACT-2024::0564,linked to lead-in
+211,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0608,operative,Article 25 – Responsibilities along the AI value chain,1,EU-AI-ACT-2024::0606,linked to lead-in
+212,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0615,operative,Article 25 – Responsibilities along the AI value chain,4,,kept with paragraph number
+213,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0625,operative,Article 26 – Obligations of deployers of high-risk AI systems,7,,operative
+214,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0635,operative,Article 26 – Obligations of deployers of high-risk AI systems,11,,operative
+215,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0751,operative,Article 43 – Conformity assessment,4,,kept with paragraph number
+216,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0855,operative,Article 56 – Codes of practice,6,,kept with paragraph number
+217,EU-AI-ACT-2024,ok,EU-AI-ACT-2024::0866,operative,Article 57 – AI regulatory sandboxes,5,,operative
+218,EU-AI-ACT-2024,wrong_heading,EU-AI-ACT-2024::0885,operative,"Article 58 – Detailed arrangements for, and functioning of, AI regulatory sandboxes",1,,heading and paragraph restored
+219,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0899,operative,"Article 58 – Detailed arrangements for, and functioning of, AI regulatory sandboxes",2,EU-AI-ACT-2024::0890,linked to lead-in
+220,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::0934,operative,Article 60 – Testing of high-risk AI systems in real world conditions outside AI regulatory sandboxes,4,EU-AI-ACT-2024::0924,linked to lead-in
+221,EU-AI-ACT-2024,wrong_heading,EU-AI-ACT-2024::1043,operative,Article 71 – EU database for high-risk AI systems listed in Annex III,5,,heading and paragraph restored
+222,EU-AI-ACT-2024,wrong_heading,EU-AI-ACT-2024::1124,operative,Article 80 – Procedure for dealing with AI systems classified by the provider as non-high-risk in application of Annex III,1,,heading and paragraph restored
+223,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::1179,operative,Article 92 – Power to conduct evaluations,1,EU-AI-ACT-2024::1177,linked to lead-in
+224,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::1229,operative,Article 99 – Penalties,4,EU-AI-ACT-2024::1223,linked to lead-in
+225,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::1264,operative,Article 101 – Fines for providers of general-purpose AI models,1,EU-AI-ACT-2024::1262,linked to lead-in
+226,EU-AI-ACT-2024,noise,EU-AI-ACT-2024::1314,noise,Article 111 – AI systems already placed on the market or put into service and general-purpose AI models already placed on the marked,3,,fixed
+227,EU-AI-ACT-2024,merge_prev,EU-AI-ACT-2024::1318,operative,Article 112 – Evaluation and review,2,EU-AI-ACT-2024::1316,linked to lead-in
+228,EU-AI-ACT-2024,noise,EU-AI-ACT-2024::1356,annex,Annex I – List of Union harmonisation legislation,10,,fixed
+229,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1368,annex,"Annex II – List of criminal offences referred to in Article 5(1), first subparagraph, point (h)(iii)",,EU-AI-ACT-2024::1367,fixed
+230,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1371,annex,"Annex II – List of criminal offences referred to in Article 5(1), first subparagraph, point (h)(iii)",,EU-AI-ACT-2024::1367,fixed
+231,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1417,annex,Annex IV – Technical documentation referred to in Article 11(1),1,EU-AI-ACT-2024::1415,fixed
+232,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1421,annex,Annex IV – Technical documentation referred to in Article 11(1),1,EU-AI-ACT-2024::1415,fixed
+233,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1440,annex,Annex V – EU declaration of conformity,,,fixed
+234,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1447,annex,Annex V – EU declaration of conformity,7,,fixed
+235,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1454,annex,Annex VII – Conformity based on an assessment of the quality management system and an assessment of the technical documentation,,,fixed
+236,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1457,annex,Annex VII – Conformity based on an assessment of the quality management system and an assessment of the technical documentation,3,EU-AI-ACT-2024::1455,fixed
+237,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1442,annex,Annex V – EU declaration of conformity,2,,fixed
+238,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1485,annex,Annex VII – Conformity based on an assessment of the quality management system and an assessment of the technical documentation,5,,fixed
+239,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1492,annex,Annex VIII – Information to be submitted upon the registration of high-risk AI systems in accordance with Article 49,2,,fixed
+240,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1490,annex,Annex VIII – Information to be submitted upon the registration of high-risk AI systems in accordance with Article 49,,,fixed
+241,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1497,annex,Annex VIII – Information to be submitted upon the registration of high-risk AI systems in accordance with Article 49,7,,fixed
+242,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1530,annex,Annex X,1,EU-AI-ACT-2024::1528,fixed
+243,EU-AI-ACT-2024,annex,EU-AI-ACT-2024::1552,annex,"Annex XI – Technical documentation referred to in Article 53(1), point (a) — technical documentation for providers of general-purpose AI models",1,EU-AI-ACT-2024::1547,fixed

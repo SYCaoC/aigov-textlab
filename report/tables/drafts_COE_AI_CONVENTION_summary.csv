@@ -1,0 +1,3 @@
+﻿mechanism_id,step,from_doc,to_doc,from_stage,to_stage,n_from,n_to,unchanged,modified,deleted,added,softened,hardened,mixed,softening_index,binding_deleted,binding_added,mean_modal_from,mean_modal_to,share_binding_from,share_binding_to,hedges_from,hedges_to
+COE_AI_CONVENTION,1,COE-CAI-2023-V1-RZD,COE-CAI-2023-V2-CWD,revised_zero_draft,consolidated_working_draft,100,93,19,39,42,35,4,8,0,-0.103,33,19,2.61,2.398,0.83,0.72,15,11
+COE_AI_CONVENTION,2,COE-CAI-2023-V2-CWD,COE-CAI-2024-V3-FINAL,consolidated_working_draft,final,93,106,19,53,21,34,4,7,0,-0.057,11,23,2.398,2.575,0.72,0.764,11,16
